@@ -24,7 +24,7 @@
         }
     },
     "require": {
-        "symfony/console": "^7.3"
+        "symfony/console": "^8.0"
     },
     "require-dev": {
         "pestphp/pest": "^4.1"
